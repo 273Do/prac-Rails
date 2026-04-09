@@ -1,0 +1,17 @@
+<h1>Products</h1>
+
+<div id="products">
+
+  <%= link_to "New product", new_product_path %>
+  
+  <%# <%=は返り値をブラウザに出力 %>
+  <% @products.each do |product| %>
+    <div>
+      <a href="/products/<%= product.id %>">
+        <%= product.name %>
+      </a>
+      <%# 自動で生成することも可能 %>
+      <%# <%= link_to product.name, product_path(product.id) %>
+    </div>
+  <% end %>
+</div>

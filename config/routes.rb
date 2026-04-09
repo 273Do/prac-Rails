@@ -19,5 +19,6 @@ Rails.application.routes.draw do
   # post "/products", to: "products#create"
   # get "/products/:id", to: "products#show"
 
+  root "products#index" # ルートパスをProductsControllerのindexアクションに設定
   resources :products # 用意されているルーティングを一括で定義する便利なメソッド(一部しか使わない場合は使用しない)
 end
