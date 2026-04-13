@@ -6,6 +6,7 @@ class ProductsController < ApplicationController
   def index
     # @でインスタンス変数を定義することで、対応するビューからも参照できるようになる。
     @products = Product.all
+    # render json: { products: @products }, status: 200
   end
 
   # 中身が空のアクションは、対応するビューを表示するだけのアクションになる。

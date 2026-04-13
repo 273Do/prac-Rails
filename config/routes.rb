@@ -20,5 +20,7 @@ Rails.application.routes.draw do
   # get "/products/:id", to: "products#show"
 
   root "products#index" # ルートパスをProductsControllerのindexアクションに設定
+
+  # シンボルは一度生成されると同じ領域をずっと使う
   resources :products # 用意されているルーティングを一括で定義する便利なメソッド(一部しか使わない場合は使用しない)
 end
